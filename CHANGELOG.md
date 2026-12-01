@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-01
+
 ### Added
 
 - Local reading of Hargassner pellet boilers over the telnet data stream (Nano-PK, firmware V14_1HAR_q1): boiler, return, flue gas and outdoor temperatures, power, oxygen and fault code.
@@ -24,4 +26,5 @@ the notes of the version's GitHub Release.
 
 - The demo devices, the Open-Meteo example driver and the template's demo triggers, action and widget.
 
-[Unreleased]: https://github.com/gboulvin/gladys-hargassner/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-hargassner/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-hargassner/releases/tag/v1.1.0
