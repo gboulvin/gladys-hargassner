@@ -1,6 +1,6 @@
 # Hargassner
 
-Intégration Hargassner pour Gladys Assistant.
+Suivez votre chaudière à granulés Hargassner en local depuis Gladys : températures, puissance, oxygène et défauts.
 
 ## Installation
 
@@ -10,11 +10,15 @@ Intégration Hargassner pour Gladys Assistant.
 
 ## Configuration
 
-Ouvrez l'onglet **Configuration** de l'intégration et remplissez les champs demandés. Chaque champ est expliqué directement à l'écran. Enregistrez : l'intégration se connecte et affiche son état.
+Ouvrez l'onglet **Configuration** et saisissez l'**adresse IP** du régulateur de la chaudière (réseau local, sans cloud). Le port telnet par défaut est 23. Utilisez **Tester la connexion** pour vérifier, puis enregistrez. Format géré : Nano-PK, firmware V14_1HAR_q1 (d'autres firmwares peuvent donner des valeurs erronées).
 
 ## Utilisation
 
-Les appareils trouvés par l'intégration apparaissent dans Gladys. Vous pouvez les ajouter à vos tableaux de bord et les utiliser dans vos scènes.
+L'intégration crée un appareil, **Hargassner pellet boiler**, avec les températures chaudière, retour, fumées et extérieure, la puissance, l'oxygène et le code de défaut. Les valeurs sont lues toutes les 5 minutes par défaut (réglable, 1 minute minimum). La chaudière est en lecture seule.
+
+## Scènes et tableaux de bord
+
+**Déclencheurs :** _Défaut chaudière_ (variable `fault_code`), _Défaut chaudière résolu_, _Chaudière injoignable_. **Action :** _Rafraîchir la chaudière_ (sorties `boiler_temperature`, `power`, `has_fault`). **Widget :** _État de la chaudière_ avec températures en direct, puissance, connexion, défaut et bouton de rafraîchissement.
 
 ## Aide
 

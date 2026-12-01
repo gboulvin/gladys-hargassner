@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2f36"/>
+      <stop offset="1" stop-color="#14171b"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#e30613"/>
+      <stop offset="1" stop-color="#ffb000"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="534" fill="url(#bg)"/>
+  <!-- boiler body -->
+  <rect x="270" y="70" width="260" height="270" rx="26" fill="#e9ecef"/>
+  <rect x="290" y="90" width="220" height="40" rx="8" fill="#e30613"/>
+  <circle cx="400" cy="235" r="62" fill="#14171b"/>
+  <!-- flame -->
+  <path d="M400 180 C425 210 440 225 430 252 C424 270 408 278 400 278 C380 278 368 262 372 245 C376 228 392 222 400 180 Z" fill="url(#flame)"/>
+  <path d="M400 232 C410 244 414 252 408 262 C404 268 396 268 392 262 C388 254 394 246 400 232 Z" fill="#fff3c4"/>
+  <!-- pellets -->
+  <g fill="#b98b57">
+    <rect x="300" y="355" width="34" height="14" rx="7"/>
+    <rect x="345" y="365" width="34" height="14" rx="7"/>
+    <rect x="395" y="355" width="34" height="14" rx="7"/>
+    <rect x="445" y="365" width="34" height="14" rx="7"/>
+    <rect x="320" y="378" width="34" height="14" rx="7"/>
+    <rect x="410" y="380" width="34" height="14" rx="7"/>
+  </g>
+  <text x="400" y="460" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="78" font-weight="700" fill="#ffffff">Hargassner</text>
+  <text x="400" y="505" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#ffb000">Pellet boiler · local</text>
+</svg>

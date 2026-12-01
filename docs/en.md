@@ -1,6 +1,6 @@
 # Hargassner
 
-Chaudières granulés Hargassner
+Monitor your Hargassner pellet boiler locally from Gladys: temperatures, power, oxygen and faults.
 
 ## Installation
 
@@ -10,11 +10,15 @@ Chaudières granulés Hargassner
 
 ## Configuration
 
-Open the **Configuration** tab of the integration and fill in the requested fields. Each field is explained on the screen. Save: the integration connects and shows its status.
+Open the **Configuration** tab and enter the **IP address** of the boiler controller (your home network, no cloud). The default telnet port is 23. Use **Test the connection** to check it, then save. Supported layout: Nano-PK, firmware V14_1HAR_q1 (other firmware versions may show wrong values).
 
 ## Usage
 
-The devices found by the integration show up in Gladys. You can add them to your dashboards and use them in your scenes.
+The integration creates one device, **Hargassner pellet boiler**, with boiler, return, flue gas and outdoor temperatures, power, oxygen and fault code. Values refresh every 5 minutes by default (adjustable, 1 minute minimum). The boiler is read-only.
+
+## Scenes and dashboards
+
+**Triggers:** _Boiler fault_ (variable `fault_code`), _Boiler fault cleared_, _Boiler unreachable_. **Action:** _Refresh the boiler_ (outputs `boiler_temperature`, `power`, `has_fault`). **Widget:** _Boiler status_ with live temperatures, power, connection, fault and a refresh button.
 
 ## Help
 
